@@ -46,6 +46,8 @@ The output of Instumentation amplifier is given by
 
 
 **RESULT:**
+
+
 Thus a Instrumentation Amplifier was implemented using op-amp IC 741.
  
 
